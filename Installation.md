@@ -1,5 +1,3 @@
-# Installation
-
 ## Prérequis
 
 Pour faire fonctionner le site sur votre machine ou sur serveur, il faut :
